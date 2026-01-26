@@ -87,18 +87,18 @@ export function Footer() {
                             <li className="flex items-start space-x-3">
                                 <MapPin className="h-5 w-5 text-secondary shrink-0" />
                                 <span>
-                                    123 Charity Lane, City Name,
+                                    Hyderabad, India
                                     <br />
-                                    State, India - 500001
+                                    (Fully Online)
                                 </span>
                             </li>
                             <li className="flex items-center space-x-3">
                                 <Phone className="h-5 w-5 text-secondary shrink-0" />
-                                <span>+91 98765 43210</span>
+                                <span>9390327264</span>
                             </li>
                             <li className="flex items-center space-x-3">
                                 <Mail className="h-5 w-5 text-secondary shrink-0" />
-                                <span>info@pranavifoundation.org</span>
+                                <span>pranavifoundation@gmail.com</span>
                             </li>
                         </ul>
                     </div>

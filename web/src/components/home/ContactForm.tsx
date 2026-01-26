@@ -28,7 +28,7 @@ export function ContactForm() {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <div className="space-y-2">
                             <label htmlFor="phone" className="text-sm font-medium">Phone</label>
-                            <Input id="phone" placeholder="+91 98765 43210" className="bg-white" />
+                            <Input id="phone" placeholder="9390327264" className="bg-white" />
                         </div>
                         <div className="space-y-2">
                             <label htmlFor="subject" className="text-sm font-medium">Subject</label>

@@ -28,8 +28,7 @@ export default function ContactPage() {
                                 </div>
                                 <div>
                                     <h3 className="font-semibold text-lg">Phone</h3>
-                                    <p className="text-muted-foreground">+91 98765 43210</p>
-                                    <p className="text-muted-foreground">+91 99887 76655</p>
+                                    <p className="text-muted-foreground">9390327264</p>
                                 </div>
                             </div>
 
@@ -39,8 +38,7 @@ export default function ContactPage() {
                                 </div>
                                 <div>
                                     <h3 className="font-semibold text-lg">Email</h3>
-                                    <p className="text-muted-foreground">info@pranavifoundation.org</p>
-                                    <p className="text-muted-foreground">support@pranavifoundation.org</p>
+                                    <p className="text-muted-foreground">pranavifoundation@gmail.com</p>
                                 </div>
                             </div>
 
@@ -49,12 +47,18 @@ export default function ContactPage() {
                                     <MapPin className="w-6 h-6" />
                                 </div>
                                 <div>
-                                    <h3 className="font-semibold text-lg">Office Address</h3>
+                                    <h3 className="font-semibold text-lg">Location</h3>
                                     <p className="text-muted-foreground">
-                                        123 Charity Lane, Jubilee Hills,<br />
-                                        Hyderabad, Telangana 500033
+                                        Hyderabad, India<br />
+                                        <span className="text-sm opacity-80">(Fully Online Operations)</span>
                                     </p>
                                 </div>
+                            </div>
+
+                            <div className="border-t pt-6 mt-6">
+                                <h3 className="font-bold text-xl mb-2 text-primary">Leadership</h3>
+                                <p className="font-semibold text-lg">Sindhu Kantiwada</p>
+                                <p className="text-muted-foreground">President of the Foundation</p>
                             </div>
                         </div>
                     </div>
